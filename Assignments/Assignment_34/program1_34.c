@@ -6,7 +6,7 @@
 // Function Name : Display
 // Input         : Integer
 // Output        : Print
-// Descryption   : ex, 5 * 4 * print Number Given By user
+// Descryption   : Print Number and * In Reverse order
 // Date          : 10/12/2026
 // Author        : Prasad Nitin Lolage
 //
